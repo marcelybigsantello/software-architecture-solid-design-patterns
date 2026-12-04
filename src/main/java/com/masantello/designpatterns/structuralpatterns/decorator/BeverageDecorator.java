@@ -8,8 +8,6 @@ public class BeverageDecorator implements Beverage {
         this.beverage = beverage;
     }
 
-    public BeverageDecorator() {
-    }
 
     @Override
     public int getCost() {
