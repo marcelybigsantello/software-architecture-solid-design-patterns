@@ -1,6 +1,6 @@
 package com.masantello.designpatterns.structuralpatterns.decorator;
 
-public class BeverageDecorator implements Beverage {
+public abstract class BeverageDecorator implements Beverage {
 
     protected Beverage beverage;
 
